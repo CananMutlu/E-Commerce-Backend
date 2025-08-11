@@ -1,0 +1,69 @@
+# ---------- OS junk ----------
+.DS_Store
+Thumbs.db
+
+# ---------- IDE / Tools ----------
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# ---------- Build output (all subfolders) ----------
+**/[Bb]in/
+**/[Oo]bj/
+**/out/
+**/publish/
+artifacts/
+
+# ---------- NuGet ----------
+*.nupkg
+*.snupkg
+# Old-style packages folder (solution-level)
+packages/
+!packages/build/
+!packages/repositories.config
+
+# ---------- Logs ----------
+*.log
+**/Logs/
+
+# ---------- Tests & Coverage ----------
+**/TestResults/
+*.trx
+*.coverage
+*.coveragexml
+**/coverage*/
+.coverage/
+
+# ---------- ASP.NET Core (local only) ----------
+appsettings.*.local.json
+appsettings.Local.json
+**/Properties/PublishProfiles/*.pubxml.user
+# Optional: uncomment to ignore local launch profiles
+# **/Properties/launchSettings.json
+
+# ---------- JetBrains / ReSharper / NCrunch ----------
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# ---------- IIS / Local DB ----------
+_IISExpress/
+**/_IISExpress/
+*.mdf
+*.ldf
+
+# ---------- SPA subfolders (ClientApp etc.) ----------
+**/node_modules/
+**/dist/
+**/build/
+
+
+# -- appsettings --
+appsettings.json
